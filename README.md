@@ -32,3 +32,7 @@ Homebrew affiche ensuite la commande qui relie le skill à Claude Code ou à Vib
 Mettre à jour : `brew upgrade audit-code-complet`
 
 Désinstaller : `brew uninstall audit-code-complet`, puis supprimer le lien `audit-code-complet` dans `~/.claude/skills` ou `~/.vibe/skills`.
+
+## Licence
+
+[MIT](LICENSE) : les recettes de ce dépôt. Chaque outil a la sienne, dans son propre dépôt.
