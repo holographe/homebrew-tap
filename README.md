@@ -4,12 +4,12 @@ Ouvert à tous : aucun compte n'est nécessaire. / Open to everyone: no account 
 
 | | | |
 |---|---|---|
-| **[WebMagnet](https://github.com/holographe/WebMagnet)** | Copy an entire website and read it offline: Mac app and command | `brew install holographe/tap/webmagnet` |
+| **[WebMagnet](https://github.com/holographe/WebMagnet)** | Website downloader: save an entire site and read it offline (Mac app and command) | `brew install holographe/tap/webmagnet` |
 | **[audit-code-complet](https://github.com/holographe/Audit-code-complet)** | Code audit skill for Claude Code and Vibe (in French) | `brew install holographe/tap/audit-code-complet` |
 
 ## WebMagnet
 
-Copier un site web entier et le lire sans Internet : application et commande pour macOS ([dépôt du projet](https://github.com/holographe/WebMagnet)). Il faut Xcode 26 ou plus récent.
+Aspirateur de sites web : enregistrer un site entier et le lire sans Internet, application et commande pour macOS ([dépôt du projet](https://github.com/holographe/WebMagnet)). Il faut Xcode 26 ou plus récent.
 
 ```sh
 brew install holographe/tap/webmagnet

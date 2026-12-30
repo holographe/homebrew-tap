@@ -1,9 +1,10 @@
 class Webmagnet < Formula
-  desc "Copy an entire website to read offline: command-line tool and Mac app"
+  desc "Website downloader: save an entire site and read it offline (CLI and Mac app)"
   homepage "https://github.com/holographe/WebMagnet"
   url "https://github.com/holographe/WebMagnet/releases/download/v1.0/WebMagnet-1.0.tar.gz"
-  sha256 "684ca8ee8b99810532ae8bb41bb376e33c32a470101dae123d394cb6aeecb4fa"
+  sha256 "fc8963b85506646e384c2be065307fc011b954e6d7177953ff82a54d96eebb2b"
   license "MIT"
+  revision 1
   head "https://github.com/holographe/WebMagnet.git", branch: "main"
 
   depends_on xcode: ["26.0", :build]
